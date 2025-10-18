@@ -1,0 +1,13 @@
+com\example\kafka\config\KafkaConfig$Topics.class
+com\example\kafka\serializer\JsonSerializer.class
+com\example\kafka\model\OrderEvent.class
+com\example\kafka\model\SystemEvent$Level.class
+com\example\kafka\KafkaProducerApplication.class
+com\example\kafka\model\UserEvent$EventType.class
+com\example\kafka\model\UserEvent.class
+com\example\kafka\KafkaProducerDemo.class
+com\example\kafka\model\OrderEvent$OrderItem.class
+com\example\kafka\producer\MessageProducer.class
+com\example\kafka\model\SystemEvent.class
+com\example\kafka\config\KafkaConfig.class
+com\example\kafka\model\OrderEvent$Status.class

@@ -1,0 +1,9 @@
+C:\Users\luoyn\Desktop\docker\src\main\java\com\example\kafka\SimpleMessageSender.java
+C:\Users\luoyn\Desktop\docker\src\main\java\com\example\kafka\model\UserEvent.java
+C:\Users\luoyn\Desktop\docker\src\main\java\com\example\kafka\config\KafkaConfig.java
+C:\Users\luoyn\Desktop\docker\src\main\java\com\example\kafka\producer\MessageProducer.java
+C:\Users\luoyn\Desktop\docker\src\main\java\com\example\kafka\serializer\JsonSerializer.java
+C:\Users\luoyn\Desktop\docker\src\main\java\com\example\kafka\KafkaProducerDemo.java
+C:\Users\luoyn\Desktop\docker\src\main\java\com\example\kafka\model\OrderEvent.java
+C:\Users\luoyn\Desktop\docker\src\main\java\com\example\kafka\model\SystemEvent.java
+C:\Users\luoyn\Desktop\docker\src\main\java\com\example\kafka\KafkaProducerApplication.java
